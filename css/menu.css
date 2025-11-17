@@ -1,0 +1,121 @@
+body {
+  font-family: 'Lato', sans-serif;
+  margin: 0;
+  background-color: #b30000; /* Rojo del carrito */
+}
+
+.navbar {
+  background-color: #FFD700; /* Amarillo */
+  color: black;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 30px;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.2);
+}
+
+.logo {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.8em;
+  color: black;
+}
+
+.logo span {
+  color: red;
+}
+
+.botones-nav button {
+  background-color: red;
+  color: white;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: bold;
+  margin-left: 10px;
+  transition: 0.3s;
+}
+
+.botones-nav button:hover {
+  background-color: darkred;
+}
+
+main {
+  padding: 30px;
+  text-align: center;
+}
+
+.titulo {
+  font-family: 'Playfair Display', serif;
+  color: yellow;
+  font-size: 2em;
+  margin-bottom: 20px;
+}
+
+.menu-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 25px;
+}
+
+.card {
+  background: white;
+  border-radius: 15px;
+  width: 240px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+  text-align: center;
+  overflow: hidden;
+  transition: transform 0.3s;
+  position: relative;
+}
+
+.card:hover {
+  transform: scale(1.05);
+}
+
+.card img {
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+}
+
+.card h3 {
+  color: black;
+  font-family: 'Playfair Display', serif;
+  margin: 10px 0 5px 0;
+}
+
+.card p {
+  color: #333;
+  margin: 5px 0;
+}
+
+.card button {
+  background-color: red;
+  color: white;
+  border: none;
+  padding: 8px 15px;
+  border-radius: 8px;
+  cursor: pointer;
+  margin-bottom: 10px;
+  transition: 0.3s;
+}
+
+.card button:hover {
+  background-color: darkred;
+}
+
+.mensaje {
+  position: absolute;
+  top: -25px;
+  left: 50%;
+  transform: translateX(-50%);
+  background-color: #FFD700;
+  color: black;
+  padding: 5px 10px;
+  border-radius: 8px;
+  font-weight: bold;
+  font-size: 0.9em;
+  display: none;
+}

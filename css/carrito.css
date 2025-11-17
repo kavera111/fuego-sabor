@@ -1,0 +1,136 @@
+body {
+  font-family: 'Lato', sans-serif;
+  margin: 0;
+  background-color: #b30000; /* Rojo igual al menú */
+  color: white;
+  text-align: center;
+}
+
+.navbar {
+  background-color: #FFD700; /* Amarillo */
+  color: black;
+  padding: 15px 30px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.logo {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.8em;
+  color: black;
+}
+
+.logo span {
+  color: red;
+}
+
+main {
+  padding: 30px;
+}
+
+.titulo {
+  font-family: 'Playfair Display', serif;
+  color: yellow;
+  font-size: 2em;
+  margin-bottom: 25px;
+}
+
+.item-carrito {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: white;
+  color: black;
+  margin: 10px auto;
+  padding: 10px;
+  border-radius: 12px;
+  width: 80%;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.3);
+}
+
+.item-carrito img {
+  width: 100px;
+  height: 80px;
+  border-radius: 10px;
+  object-fit: cover;
+}
+
+.eliminar {
+  background-color: red;
+  color: white;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.eliminar:hover {
+  background-color: darkred;
+}
+
+.acciones {
+  margin-top: 20px;
+}
+
+.btn-volver {
+  background-color: #FFD700;
+  color: black;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 10px;
+  margin-right: 10px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.btn-pago {
+  background-color: red;
+  color: white;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.btn-pago:hover {
+  background-color: darkred;
+}
+
+#metodo-pago {
+  background-color: white;
+  color: black;
+  padding: 20px;
+  border-radius: 12px;
+  margin-top: 20px;
+  width: 60%;
+  margin-left: auto;
+  margin-right: auto;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+}
+
+#metodo-pago.oculto {
+  display: none;
+}
+
+#metodo-pago button {
+  background-color: #FFD700;
+  border: none;
+  margin: 10px;
+  padding: 10px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.vacio {
+  background-color: white;
+  color: red;
+  font-weight: bold;
+  padding: 15px;
+  border-radius: 12px;
+  width: 60%;
+  margin: 20px auto;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.3);
+}

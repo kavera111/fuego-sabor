@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sabor&Fuego - Inicio</title>
+
+  <!-- Estilos -->
+  <link rel="stylesheet" href="css/inicio.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Lato&display=swap" rel="stylesheet" />
+
+  <!-- Íconos de redes sociales -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+  <header class="navbar">
+    <h1 class="logo">Sabor<span>&</span>Fuego</h1>
+
+    <!-- 🔍 BUSCADOR -->
+    <div class="search-container">
+      <input type="text" id="buscador" placeholder="Buscar..." />
+      <button onclick="buscar()"><i class="fas fa-search"></i></button>
+    </div>
+
+    <nav class="nav-links">
+      <a href="index.html" class="btn-nav">Inicio</a>
+      <a href="menu.html" class="btn-nav">Menú</a>
+
+      <!-- 🌐 REDES SOCIALES -->
+      <div class="social-icons">
+        <a href="https://facebook.com" target="_blank"><i class="fab fa-facebook-f"></i></a>
+        <a href="https://instagram.com" target="_blank"><i class="fab fa-instagram"></i></a>
+        <a href="https://wa.me/573001234567" target="_blank"><i class="fab fa-whatsapp"></i></a>
+      </div>
+    </nav>
+  </header>
+
+<main class="inicio-container">
+
+  <div class="inicio-texto">
+    <h2>El sabor que enciende tus sentidos</h2>
+    <p>Prueba nuestras salchipapas y salvajadas llenas de pasión, sabor y fuego.</p>
+
+    <br><br>
+
+    <button class="btn-ver-menu" onclick="window.location.href='menu.html'">
+      Ver Menú
+    </button>
+  </div>
+
+  <div class="inicio-imagen">
+    <img src="img/cheff.png" alt="Chef Cocinando">
+  </div>
+
+</main>
+
+
+
+  <footer>
+    <p>© 2025 Sabor&Fuego. Todos los derechos reservados.</p>
+  </footer>
+
+  <!-- Script -->
+  <script>
+    function buscar() {
+      const valor = document.getElementById('buscador').value.trim();
+      if (valor) {
+        alert('Buscando: ' + valor + ' 🔍');
+      } else {
+        alert('Por favor escribe algo para buscar 😋');
+      }
+    }
+  </script>
+</body>
+</html>
+
